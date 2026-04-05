@@ -1,32 +1,37 @@
-We (Old Ringtones Apps) respect your privacy and are committed to protecting your privacy by clearly communicating what information we collect and how we use it, and giving you options to manage our use of your personal information.
+Privacy Policy
 
-1.App Permissions
+We (Old Ringtones Apps) respect your privacy and are committed to protecting it. This policy clearly communicates what information we collect, how we use it, and gives you options to manage your personal data.
 
-	•Read and Write Permission
-This permission is required to download ringtones to your phone and set them as ringtones. 
-	•Write Settings
-This permission is required to change system settings. We only ask for this permission to make sounds as ringtones.
-	•Read Audio Permission
-This permission is required to download ringtones on Android 13 and higher devices.
-	•Internet
-We ask for this permission to show admob ads.
+1. App Permissions
+The following permissions are required for the application's core functions:
 
-2.Ads
-Appodeal ads are used. Ads were personalized and show ads based on your interests.
+Read and Write Permission: This permission is required to download ringtones to your phone and set them as ringtones.
 
-3.Firebase
-The application has Firebase database and analytics service. The database contains only our information. No information about you is stored here. In the analytics part, instant data is shown. Your application usage behaviors are not stored.
+Write Settings: This permission is required to change system settings. We only ask for this permission to set downloaded sounds directly as ringtones.
 
-4.Onesignal
-The application contains the Onesignal notification service SDK. We're using this to send you notifications.
+Read Audio Permission: This permission is required to download and manage ringtones on Android 13 and higher devices.
 
-5.Other Data
-Crash data is viewed without your personal information. We use them to make our app better.
+Internet: We ask for this permission to load and show Appodeal ads.
 
-This app targets 18 years and older. Not eligible for the Children and Families Programme.
+2. Ads and Data Collection (GDPR & CCPA Compliance)
+We use Appodeal as our advertising provider. (Please note that Admob services have been entirely removed from our app).
 
-The app is also subject to the appodeal privacy policy. For more information, you can visit appodeal's current privacy policy. https://appodeal.com/privacy-policy/
+To provide personalized ads based on your interests, Appodeal may collect your IP address and Advertising ID.
 
+In compliance with the General Data Protection Regulation (GDPR) and the California Consumer Privacy Act (CCPA), explicit user consent is requested for ad personalization and data processing in applicable regions.
 
+The app is subject to the Appodeal privacy policy. For more comprehensive information on how they handle and protect your data, you can visit Appodeal's current privacy policy: https://appodeal.com/privacy-policy/
 
-If you have privacy concerns, you can contact us. You can send an e-mail from the contact tab in the applications or from here. old.ringtones@yandex.com
+3. Notification Services
+The application contains the OneSignal notification service SDK. We use this to send you necessary updates and notifications.
+(Note: Firebase database and analytics services have been removed from our application. We do not store your app usage behavior or personal data.)
+
+4. Crash and Performance Data
+Crash data is reviewed entirely anonymously and does not contain your personal information. We use this data solely to improve our app's performance and stability.
+
+5. Target Audience
+This app targets individuals 18 years and older. It is not eligible for the Google Play Children and Families Programme.
+
+6. Contact Us
+If you have privacy concerns, questions, or data requests, you can contact us. You can send an e-mail from the contact tab in the application or directly to the address below:
+Email: old.ringtones@yandex.com
